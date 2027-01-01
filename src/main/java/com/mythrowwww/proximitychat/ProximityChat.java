@@ -6,7 +6,7 @@ import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.Bukkit;
 import org.bukkit.Location;
-import org.bukkit.advancement.AdvancementDisplay;
+import io.papermc.paper.advancement.AdvancementDisplay;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
@@ -118,7 +118,7 @@ public final class ProximityChat extends JavaPlugin implements Listener {
         AdvancementDisplay display =
             event.getAdvancement().getDisplay();
 
-        if (display == null || !display.shouldAnnounceChat()) return;
+        if (display == null || !display.doesAnnounceToChat()) return;
 
         Player player = event.getPlayer();
 
