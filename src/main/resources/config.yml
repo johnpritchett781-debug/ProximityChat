@@ -1,0 +1,13 @@
+
+# Horizontal proximity radius in blocks
+radius: 512
+
+# Only send messages to players in the same world
+same-world-only: true
+
+messages:
+  chat: true
+  join: true
+  leave: true
+  death: true
+  advancements: true
