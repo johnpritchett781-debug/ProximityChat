@@ -1,0 +1,7 @@
+
+name: ProximityChat
+version: 1.0.0
+main: com.mythrowwww.proximitychat.ProximityChat
+api-version: '26.2'
+author: Mythrowwww
+description: Horizontal proximity chat and local server messages.
